@@ -15,15 +15,6 @@ canbus_uuid: cc6874246fde
 [mcu host]
 serial: /tmp/klipper_host_mcu
 
-[printer]
-kinematics: corexy
-max_velocity: 800
-
-[resonance_tester]
-accel_chip: adxl345
-probe_points:
-    165, 150, 50
-
 [extruder]
 nozzle_diameter: 0.400
 pressure_advance: 0.044
